@@ -1,0 +1,33 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal build/cook outputs
+Build/
+
+# IDE/editor local files
+.idea/
+.vscode/
+.vs/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python tooling (for scripts/tools)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and local environment
+*.log
+.env
+.env.*
+
+
+cesium-request-cache.sqlite
+cesium-request-cache.sqlite-shm
+cesium-request-cache.sqlite-wal
