@@ -39,6 +39,8 @@ Command-line rebuild helper:
 
 - Rebuild: `./tools/rebuild.sh`
 - Clean rebuild: `./tools/rebuild.sh --clean`
+- Windows rebuild: `tools\rebuild_windows.bat`
+- Windows clean rebuild: `tools\rebuild_windows.bat --clean`
 
 Editor launch helper:
 
